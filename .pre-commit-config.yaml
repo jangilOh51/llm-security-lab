@@ -1,0 +1,7 @@
+repos:
+  # .claude/skills/ 아래 스킬(SKILL.md)의 구조·frontmatter·링크·내용을 검사합니다.
+  # .claude/skills/ 파일이 바뀐 커밋에서만 실행됩니다.
+  - repo: https://github.com/agent-ecosystem/skill-validator
+    rev: 14e201b75909f123bf04a950997d856efc044bdd  # frozen: v1.8.0
+    hooks:
+      - id: skill-validator-claude

@@ -1,0 +1,47 @@
+id: owasp/llm-top10-2025
+publisher: OWASP GenAI Security Project
+title: OWASP Top 10 for LLM Applications 2025
+version: "2025"
+published: 2024-11
+url: https://genai.owasp.org/llm-top-10/
+license: CC BY-SA 4.0 (원문에서 확인 필요)
+license_url: null
+redistribution: unknown             # 원문의 라이선스 표기를 확인한 뒤 allowed로 변경
+status: 미수집
+retrieved: null
+
+files: []
+
+items:
+  - id: LLM01
+    title: Prompt Injection
+    entry: null
+  - id: LLM02
+    title: Sensitive Information Disclosure
+    entry: null
+  - id: LLM03
+    title: Supply Chain
+    entry: null
+  - id: LLM04
+    title: Data and Model Poisoning
+    entry: null
+  - id: LLM05
+    title: Improper Output Handling
+    entry: null
+  - id: LLM06
+    title: Excessive Agency
+    entry: null
+  - id: LLM07
+    title: System Prompt Leakage
+    entry: null
+  - id: LLM08
+    title: Vector and Embedding Weaknesses
+    entry: null
+  - id: LLM09
+    title: Misinformation
+    entry: null
+  - id: LLM10
+    title: Unbounded Consumption
+    entry: null
+
+notes: 실습 취약점 ID의 기준 문서.

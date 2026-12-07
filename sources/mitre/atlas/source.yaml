@@ -1,0 +1,18 @@
+id: mitre/atlas
+publisher: MITRE
+title: MITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems)
+version: null                       # 수집 시 ATLAS 데이터 버전 기록
+published: null
+url: https://atlas.mitre.org/
+license: 확인 필요
+license_url: null
+redistribution: unknown
+status: 미수집
+retrieved: null
+
+files: []
+
+# 실습과 관련된 기법만 정리합니다. 항목 ID와 제목은 원문 확인 후 채웁니다.
+items: []
+
+notes: 전체를 복제하지 않고 실습과 관련된 기법만 정리합니다. 대응 후보는 sources/mappings.yaml 참고.

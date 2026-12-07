@@ -1,0 +1,18 @@
+id: mitre/cwe
+publisher: MITRE
+title: CWE (Common Weakness Enumeration)
+version: null                       # 수집 시 CWE 버전 기록
+published: null
+url: https://cwe.mitre.org/
+license: 확인 필요 (CWE Terms of Use)
+license_url: https://cwe.mitre.org/about/termsofuse.html
+redistribution: unknown
+status: 미수집
+retrieved: null
+
+files: []
+
+# 실습과 관련된 항목만 정리합니다. 항목 ID와 제목은 원문 확인 후 채웁니다.
+items: []
+
+notes: LLM 전용 항목과, 실습의 방어 로직과 관련된 일반 항목(XSS, 인가 누락 등)만 다룹니다.
