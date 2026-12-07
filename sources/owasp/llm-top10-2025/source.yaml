@@ -4,8 +4,8 @@ title: OWASP Top 10 for LLM Applications 2025
 version: "2025"
 published: 2024-11
 url: https://genai.owasp.org/llm-top-10/
-license: CC BY-SA 4.0 (원문에서 확인 필요)
-license_url: null
+license: CC BY-SA 4.0              # genai.owasp.org 하단 표기로 확인 (2026-12-08). PDF 원문의 표기는 수집 시 확인
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
 redistribution: unknown             # 원문의 라이선스 표기를 확인한 뒤 allowed로 변경
 status: 미수집
 retrieved: null
@@ -33,7 +33,7 @@ items:
     entry: null
   - id: LLM07
     title: System Prompt Leakage
-    entry: null
+    entry: entries/LLM07.md       # 근거: 공식 웹 페이지 (원문 파일 미수집)
   - id: LLM08
     title: Vector and Embedding Weaknesses
     entry: null
@@ -44,4 +44,4 @@ items:
     title: Unbounded Consumption
     entry: null
 
-notes: 실습 취약점 ID의 기준 문서.
+notes: 실습 취약점 ID의 기준 문서. 항목별 웹 페이지는 https://genai.owasp.org/llmrisk/llm<번호>2025-<제목>/ 형식.

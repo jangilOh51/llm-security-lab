@@ -12,4 +12,4 @@
 
 | 폴더 | 문서 | 버전 | 재배포 | 상태 |
 |---|---|---|---|---|
-| [llm-top10-2025/](llm-top10-2025/source.yaml) | OWASP Top 10 for LLM Applications 2025 | 2025 | allowed (확인 필요) | 미수집 |
+| [llm-top10-2025/](llm-top10-2025/source.yaml) | OWASP Top 10 for LLM Applications 2025 | 2025 | unknown (웹은 CC BY-SA 4.0 확인, PDF는 수집 시 확인) | 미수집 (LLM07 노트는 웹 페이지 기준) |

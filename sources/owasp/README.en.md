@@ -12,4 +12,4 @@ This repository's lab vulnerability IDs (`llm01` to `llm10`) are based on this p
 
 | Folder | Document | Version | Redistribution | Status |
 |---|---|---|---|---|
-| [llm-top10-2025/](llm-top10-2025/source.yaml) | OWASP Top 10 for LLM Applications 2025 | 2025 | allowed (to be confirmed) | Not collected |
+| [llm-top10-2025/](llm-top10-2025/source.yaml) | OWASP Top 10 for LLM Applications 2025 | 2025 | unknown (CC BY-SA 4.0 confirmed on the web; PDF to be checked when collected) | Not collected (LLM07 note based on the web page) |

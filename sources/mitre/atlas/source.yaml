@@ -15,4 +15,9 @@ files: []
 # 실습과 관련된 기법만 정리합니다. 항목 ID와 제목은 원문 확인 후 채웁니다.
 items: []
 
-notes: 전체를 복제하지 않고 실습과 관련된 기법만 정리합니다. 대응 후보는 sources/mappings.yaml 참고.
+notes: >-
+  전체를 복제하지 않고 실습과 관련된 기법만 정리합니다. 대응 후보는 sources/mappings.yaml 참고.
+  공식 데이터는 https://github.com/mitre-atlas/atlas-data 의 dist/ATLAS.yaml 입니다
+  (atlas.mitre.org/techniques/<ID> 웹 URL은 2026-12-08 단순 요청에서 404).
+  2026-12-08 v5.6.0으로 AML.T0051, AML.T0051.000, AML.T0056의 ID·이름·전술·설명을 확인했습니다
+  (sources/mappings.yaml의 llm07 대응 검증 근거). 파일은 아직 수집하지 않았고 items도 비워 둡니다.

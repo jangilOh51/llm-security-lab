@@ -66,7 +66,8 @@ Candidates to add (create a folder from `_templates/` when needed):
 
 - Keep source files **exactly as downloaded**. Edited or translated versions go in `entries/`.
 - For each source file, record the download URL, retrieval date, and SHA-256 in `files` of `source.yaml`, so we can later check whether the source changed.
-- `entries/` notes that excerpt or translate CC BY-SA documents must state the source and license.
+- `entries/` notes that excerpt or translate CC BY-SA documents must state the source, the license name and URL, and the changes made.
+- Such notes follow **the same license as the source (CC BY-SA etc.)**, regardless of the license of the repository's code. Each note says so in its `Attribution` section.
 
 ### Versions
 
@@ -75,7 +76,8 @@ Candidates to add (create a folder from `_templates/` when needed):
 
 ### Entry notes (`entries/<entry ID>.md`)
 
-- Follow the format of `_templates/entry.md` (English: `entry.en.md`): source location, summary, attack examples from the source, mitigations from the source, lab mapping, notes.
+- Follow the format of `_templates/entry.md` (English: `entry.en.md`): source location and basis, summary, risk examples / attack examples / mitigations from the source, mapping to other publishers, lab mapping, lab perspective, notes, attribution.
+- Notes are written one entry at a time with the `extract-vuln-entry` skill. Keep the source's content separate from this repository's interpretation (`Lab perspective`).
 - **Write summaries and interpretations in our own words**, in both Korean (`<entry ID>.md`) and English (`<entry ID>.en.md`). Keep excerpts from the source short and mark them as quotes.
 - If the entry is linked to the lab, fill in `lab_id`, the spec, and the attack IDs under "Lab mapping".
 
